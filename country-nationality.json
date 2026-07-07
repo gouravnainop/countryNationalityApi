@@ -1,0 +1,1002 @@
+[
+  {
+    "countryName": "Afghanistan",
+    "nationality": "Afghan"
+  },
+  {
+    "countryName": "Åland Islands",
+    "nationality": "Ålandish"
+  },
+  {
+    "countryName": "Albania",
+    "nationality": "Albanian"
+  },
+  {
+    "countryName": "Algeria",
+    "nationality": "Algerian"
+  },
+  {
+    "countryName": "American Samoa",
+    "nationality": "American Samoan"
+  },
+  {
+    "countryName": "Andorra",
+    "nationality": "Andorran"
+  },
+  {
+    "countryName": "Angola",
+    "nationality": "Angolan"
+  },
+  {
+    "countryName": "Anguilla",
+    "nationality": "Anguillian"
+  },
+  {
+    "countryName": "Antarctica",
+    "nationality": "Antarctic"
+  },
+  {
+    "countryName": "Antigua and Barbuda",
+    "nationality": "Antiguan, Barbudan"
+  },
+  {
+    "countryName": "Argentina",
+    "nationality": "Argentinean"
+  },
+  {
+    "countryName": "Armenia",
+    "nationality": "Armenian"
+  },
+  {
+    "countryName": "Aruba",
+    "nationality": "Aruban"
+  },
+  {
+    "countryName": "Australia",
+    "nationality": "Australian"
+  },
+  {
+    "countryName": "Austria",
+    "nationality": "Austrian"
+  },
+  {
+    "countryName": "Azerbaijan",
+    "nationality": "Azerbaijani"
+  },
+  {
+    "countryName": "Bahamas",
+    "nationality": "Bahamian"
+  },
+  {
+    "countryName": "Bahrain",
+    "nationality": "Bahraini"
+  },
+  {
+    "countryName": "Bangladesh",
+    "nationality": "Bangladeshi"
+  },
+  {
+    "countryName": "Barbados",
+    "nationality": "Barbadian"
+  },
+  {
+    "countryName": "Belarus",
+    "nationality": "Belarusian"
+  },
+  {
+    "countryName": "Belgium",
+    "nationality": "Belgian"
+  },
+  {
+    "countryName": "Belize",
+    "nationality": "Belizean"
+  },
+  {
+    "countryName": "Benin",
+    "nationality": "Beninese"
+  },
+  {
+    "countryName": "Bermuda",
+    "nationality": "Bermudian"
+  },
+  {
+    "countryName": "Bhutan",
+    "nationality": "Bhutanese"
+  },
+  {
+    "countryName": "Bolivia (Plurinational State of)",
+    "nationality": "Bolivian"
+  },
+  {
+    "countryName": "Bonaire, Sint Eustatius and Saba",
+    "nationality": "Dutch"
+  },
+  {
+    "countryName": "Bosnia and Herzegovina",
+    "nationality": "Bosnian, Herzegovinian"
+  },
+  {
+    "countryName": "Botswana",
+    "nationality": "Motswana"
+  },
+  {
+    "countryName": "Bouvet Island",
+    "nationality": "Norwegian"
+  },
+  {
+    "countryName": "Brazil",
+    "nationality": "Brazilian"
+  },
+  {
+    "countryName": "British Indian Ocean Territory",
+    "nationality": "Indian"
+  },
+  {
+    "countryName": "Brunei Darussalam",
+    "nationality": "Bruneian"
+  },
+  {
+    "countryName": "Bulgaria",
+    "nationality": "Bulgarian"
+  },
+  {
+    "countryName": "Burkina Faso",
+    "nationality": "Burkinabe"
+  },
+  {
+    "countryName": "Burundi",
+    "nationality": "Burundian"
+  },
+  {
+    "countryName": "Cabo Verde",
+    "nationality": "Cape Verdian"
+  },
+  {
+    "countryName": "Cambodia",
+    "nationality": "Cambodian"
+  },
+  {
+    "countryName": "Cameroon",
+    "nationality": "Cameroonian"
+  },
+  {
+    "countryName": "Canada",
+    "nationality": "Canadian"
+  },
+  {
+    "countryName": "Cayman Islands",
+    "nationality": "Caymanian"
+  },
+  {
+    "countryName": "Central African Republic",
+    "nationality": "Central African"
+  },
+  {
+    "countryName": "Chad",
+    "nationality": "Chadian"
+  },
+  {
+    "countryName": "Chile",
+    "nationality": "Chilean"
+  },
+  {
+    "countryName": "China",
+    "nationality": "Chinese"
+  },
+  {
+    "countryName": "Christmas Island",
+    "nationality": "Christmas Island"
+  },
+  {
+    "countryName": "Cocos (Keeling) Islands",
+    "nationality": "Cocos Islander"
+  },
+  {
+    "countryName": "Colombia",
+    "nationality": "Colombian"
+  },
+  {
+    "countryName": "Comoros",
+    "nationality": "Comoran"
+  },
+  {
+    "countryName": "Congo",
+    "nationality": "Congolese"
+  },
+  {
+    "countryName": "Congo (Democratic Republic of the)",
+    "nationality": "Congolese"
+  },
+  {
+    "countryName": "Cook Islands",
+    "nationality": "Cook Islander"
+  },
+  {
+    "countryName": "Costa Rica",
+    "nationality": "Costa Rican"
+  },
+  {
+    "countryName": "Croatia",
+    "nationality": "Croatian"
+  },
+  {
+    "countryName": "Cuba",
+    "nationality": "Cuban"
+  },
+  {
+    "countryName": "Curaçao",
+    "nationality": "Dutch"
+  },
+  {
+    "countryName": "Cyprus",
+    "nationality": "Cypriot"
+  },
+  {
+    "countryName": "Czech Republic",
+    "nationality": "Czech"
+  },
+  {
+    "countryName": "Denmark",
+    "nationality": "Danish"
+  },
+  {
+    "countryName": "Djibouti",
+    "nationality": "Djibouti"
+  },
+  {
+    "countryName": "Dominica",
+    "nationality": "Dominican"
+  },
+  {
+    "countryName": "Dominican Republic",
+    "nationality": "Dominican"
+  },
+  {
+    "countryName": "Ecuador",
+    "nationality": "Ecuadorean"
+  },
+  {
+    "countryName": "Egypt",
+    "nationality": "Egyptian"
+  },
+  {
+    "countryName": "El Salvador",
+    "nationality": "Salvadoran"
+  },
+  {
+    "countryName": "Equatorial Guinea",
+    "nationality": "Equatorial Guinean"
+  },
+  {
+    "countryName": "Eritrea",
+    "nationality": "Eritrean"
+  },
+  {
+    "countryName": "Estonia",
+    "nationality": "Estonian"
+  },
+  {
+    "countryName": "Ethiopia",
+    "nationality": "Ethiopian"
+  },
+  {
+    "countryName": "Falkland Islands (Malvinas)",
+    "nationality": "Falkland Islander"
+  },
+  {
+    "countryName": "Faroe Islands",
+    "nationality": "Faroese"
+  },
+  {
+    "countryName": "Fiji",
+    "nationality": "Fijian"
+  },
+  {
+    "countryName": "Finland",
+    "nationality": "Finnish"
+  },
+  {
+    "countryName": "France",
+    "nationality": "French"
+  },
+  {
+    "countryName": "French Guiana",
+    "nationality": "French Guianan"
+  },
+  {
+    "countryName": "French Polynesia",
+    "nationality": "French Polynesian"
+  },
+  {
+    "countryName": "French Southern Territories",
+    "nationality": "French"
+  },
+  {
+    "countryName": "Gabon",
+    "nationality": "Gabonese"
+  },
+  {
+    "countryName": "Gambia",
+    "nationality": "Gambian"
+  },
+  {
+    "countryName": "Georgia",
+    "nationality": "Georgian"
+  },
+  {
+    "countryName": "Germany",
+    "nationality": "German"
+  },
+  {
+    "countryName": "Ghana",
+    "nationality": "Ghanaian"
+  },
+  {
+    "countryName": "Gibraltar",
+    "nationality": "Gibraltar"
+  },
+  {
+    "countryName": "Greece",
+    "nationality": "Greek"
+  },
+  {
+    "countryName": "Greenland",
+    "nationality": "Greenlandic"
+  },
+  {
+    "countryName": "Grenada",
+    "nationality": "Grenadian"
+  },
+  {
+    "countryName": "Guadeloupe",
+    "nationality": "Guadeloupian"
+  },
+  {
+    "countryName": "Guam",
+    "nationality": "Guamanian"
+  },
+  {
+    "countryName": "Guatemala",
+    "nationality": "Guatemalan"
+  },
+  {
+    "countryName": "Guernsey",
+    "nationality": "Channel Islander"
+  },
+  {
+    "countryName": "Guinea",
+    "nationality": "Guinean"
+  },
+  {
+    "countryName": "Guinea-Bissau",
+    "nationality": "Guinea-Bissauan"
+  },
+  {
+    "countryName": "Guyana",
+    "nationality": "Guyanese"
+  },
+  {
+    "countryName": "Haiti",
+    "nationality": "Haitian"
+  },
+  {
+    "countryName": "Heard Island and McDonald Islands",
+    "nationality": "Heard and McDonald Islander"
+  },
+  {
+    "countryName": "Honduras",
+    "nationality": "Honduran"
+  },
+  {
+    "countryName": "Hong Kong",
+    "nationality": "Chinese"
+  },
+  {
+    "countryName": "Hungary",
+    "nationality": "Hungarian"
+  },
+  {
+    "countryName": "Iceland",
+    "nationality": "Icelander"
+  },
+  {
+    "countryName": "India",
+    "nationality": "Indian"
+  },
+  {
+    "countryName": "Indonesia",
+    "nationality": "Indonesian"
+  },
+  {
+    "countryName": "Iran (Islamic Republic of)",
+    "nationality": "Iranian"
+  },
+  {
+    "countryName": "Iraq",
+    "nationality": "Iraqi"
+  },
+  {
+    "countryName": "Ireland",
+    "nationality": "Irish"
+  },
+  {
+    "countryName": "Isle of Man",
+    "nationality": "Manx"
+  },
+  {
+    "countryName": "Israel",
+    "nationality": "Israeli"
+  },
+  {
+    "countryName": "Italy",
+    "nationality": "Italian"
+  },
+  {
+    "countryName": "Ivory Coast",
+    "nationality": "Ivorian"
+  },
+  {
+    "countryName": "Jamaica",
+    "nationality": "Jamaican"
+  },
+  {
+    "countryName": "Japan",
+    "nationality": "Japanese"
+  },
+  {
+    "countryName": "Jersey",
+    "nationality": "Channel Islander"
+  },
+  {
+    "countryName": "Jordan",
+    "nationality": "Jordanian"
+  },
+  {
+    "countryName": "Kazakhstan",
+    "nationality": "Kazakhstani"
+  },
+  {
+    "countryName": "Kenya",
+    "nationality": "Kenyan"
+  },
+  {
+    "countryName": "Kiribati",
+    "nationality": "I-Kiribati"
+  },
+  {
+    "countryName": "Korea (Democratic People's Republic of)",
+    "nationality": "North Korean"
+  },
+  {
+    "countryName": "Korea (Republic of)",
+    "nationality": "South Korean"
+  },
+  {
+    "countryName": "Kuwait",
+    "nationality": "Kuwaiti"
+  },
+  {
+    "countryName": "Kyrgyzstan",
+    "nationality": "Kirghiz"
+  },
+  {
+    "countryName": "Lao People's Democratic Republic",
+    "nationality": "Laotian"
+  },
+  {
+    "countryName": "Latvia",
+    "nationality": "Latvian"
+  },
+  {
+    "countryName": "Lebanon",
+    "nationality": "Lebanese"
+  },
+  {
+    "countryName": "Lesotho",
+    "nationality": "Mosotho"
+  },
+  {
+    "countryName": "Liberia",
+    "nationality": "Liberian"
+  },
+  {
+    "countryName": "Libya",
+    "nationality": "Libyan"
+  },
+  {
+    "countryName": "Liechtenstein",
+    "nationality": "Liechtensteiner"
+  },
+  {
+    "countryName": "Lithuania",
+    "nationality": "Lithuanian"
+  },
+  {
+    "countryName": "Luxembourg",
+    "nationality": "Luxembourger"
+  },
+  {
+    "countryName": "Macao",
+    "nationality": "Chinese"
+  },
+  {
+    "countryName": "Madagascar",
+    "nationality": "Malagasy"
+  },
+  {
+    "countryName": "Malawi",
+    "nationality": "Malawian"
+  },
+  {
+    "countryName": "Malaysia",
+    "nationality": "Malaysian"
+  },
+  {
+    "countryName": "Maldives",
+    "nationality": "Maldivan"
+  },
+  {
+    "countryName": "Mali",
+    "nationality": "Malian"
+  },
+  {
+    "countryName": "Malta",
+    "nationality": "Maltese"
+  },
+  {
+    "countryName": "Marshall Islands",
+    "nationality": "Marshallese"
+  },
+  {
+    "countryName": "Martinique",
+    "nationality": "French"
+  },
+  {
+    "countryName": "Mauritania",
+    "nationality": "Mauritanian"
+  },
+  {
+    "countryName": "Mauritius",
+    "nationality": "Mauritian"
+  },
+  {
+    "countryName": "Mayotte",
+    "nationality": "French"
+  },
+  {
+    "countryName": "Mexico",
+    "nationality": "Mexican"
+  },
+  {
+    "countryName": "Micronesia (Federated States of)",
+    "nationality": "Micronesian"
+  },
+  {
+    "countryName": "Moldova (Republic of)",
+    "nationality": "Moldovan"
+  },
+  {
+    "countryName": "Monaco",
+    "nationality": "Monegasque"
+  },
+  {
+    "countryName": "Mongolia",
+    "nationality": "Mongolian"
+  },
+  {
+    "countryName": "Montenegro",
+    "nationality": "Montenegrin"
+  },
+  {
+    "countryName": "Montserrat",
+    "nationality": "Montserratian"
+  },
+  {
+    "countryName": "Morocco",
+    "nationality": "Moroccan"
+  },
+  {
+    "countryName": "Mozambique",
+    "nationality": "Mozambican"
+  },
+  {
+    "countryName": "Myanmar",
+    "nationality": "Burmese"
+  },
+  {
+    "countryName": "Namibia",
+    "nationality": "Namibian"
+  },
+  {
+    "countryName": "Nauru",
+    "nationality": "Nauruan"
+  },
+  {
+    "countryName": "Nepal",
+    "nationality": "Nepalese"
+  },
+  {
+    "countryName": "Netherlands",
+    "nationality": "Dutch"
+  },
+  {
+    "countryName": "New Caledonia",
+    "nationality": "New Caledonian"
+  },
+  {
+    "countryName": "New Zealand",
+    "nationality": "New Zealander"
+  },
+  {
+    "countryName": "Nicaragua",
+    "nationality": "Nicaraguan"
+  },
+  {
+    "countryName": "Niger",
+    "nationality": "Nigerien"
+  },
+  {
+    "countryName": "Nigeria",
+    "nationality": "Nigerian"
+  },
+  {
+    "countryName": "Niue",
+    "nationality": "Niuean"
+  },
+  {
+    "countryName": "Norfolk Island",
+    "nationality": "Norfolk Islander"
+  },
+  {
+    "countryName": "North Macedonia",
+    "nationality": "Macedonian"
+  },
+  {
+    "countryName": "Northern Mariana Islands",
+    "nationality": "American"
+  },
+  {
+    "countryName": "Norway",
+    "nationality": "Norwegian"
+  },
+  {
+    "countryName": "Oman",
+    "nationality": "Omani"
+  },
+  {
+    "countryName": "Pakistan",
+    "nationality": "Pakistani"
+  },
+  {
+    "countryName": "Palau",
+    "nationality": "Palauan"
+  },
+  {
+    "countryName": "Palestine, State of",
+    "nationality": "Palestinian"
+  },
+  {
+    "countryName": "Panama",
+    "nationality": "Panamanian"
+  },
+  {
+    "countryName": "Papua New Guinea",
+    "nationality": "Papua New Guinean"
+  },
+  {
+    "countryName": "Paraguay",
+    "nationality": "Paraguayan"
+  },
+  {
+    "countryName": "Peru",
+    "nationality": "Peruvian"
+  },
+  {
+    "countryName": "Philippines",
+    "nationality": "Filipino"
+  },
+  {
+    "countryName": "Pitcairn",
+    "nationality": "Pitcairn Islander"
+  },
+  {
+    "countryName": "Poland",
+    "nationality": "Polish"
+  },
+  {
+    "countryName": "Portugal",
+    "nationality": "Portuguese"
+  },
+  {
+    "countryName": "Puerto Rico",
+    "nationality": "Puerto Rican"
+  },
+  {
+    "countryName": "Qatar",
+    "nationality": "Qatari"
+  },
+  {
+    "countryName": "Republic of Kosovo",
+    "nationality": "Kosovar"
+  },
+  {
+    "countryName": "Réunion",
+    "nationality": "French"
+  },
+  {
+    "countryName": "Romania",
+    "nationality": "Romanian"
+  },
+  {
+    "countryName": "Russian Federation",
+    "nationality": "Russian"
+  },
+  {
+    "countryName": "Rwanda",
+    "nationality": "Rwandan"
+  },
+  {
+    "countryName": "Saint Barthélemy",
+    "nationality": "Saint Barthélemy Islander"
+  },
+  {
+    "countryName": "Saint Helena, Ascension and Tristan da Cunha",
+    "nationality": "Saint Helenian"
+  },
+  {
+    "countryName": "Saint Kitts and Nevis",
+    "nationality": "Kittian and Nevisian"
+  },
+  {
+    "countryName": "Saint Lucia",
+    "nationality": "Saint Lucian"
+  },
+  {
+    "countryName": "Saint Martin (French part)",
+    "nationality": "Saint Martin Islander"
+  },
+  {
+    "countryName": "Saint Pierre and Miquelon",
+    "nationality": "French"
+  },
+  {
+    "countryName": "Saint Vincent and the Grenadines",
+    "nationality": "Saint Vincentian"
+  },
+  {
+    "countryName": "Samoa",
+    "nationality": "Samoan"
+  },
+  {
+    "countryName": "San Marino",
+    "nationality": "Sammarinese"
+  },
+  {
+    "countryName": "Sao Tome and Principe",
+    "nationality": "Sao Tomean"
+  },
+  {
+    "countryName": "Saudi Arabia",
+    "nationality": "Saudi Arabian"
+  },
+  {
+    "countryName": "Senegal",
+    "nationality": "Senegalese"
+  },
+  {
+    "countryName": "Serbia",
+    "nationality": "Serbian"
+  },
+  {
+    "countryName": "Seychelles",
+    "nationality": "Seychellois"
+  },
+  {
+    "countryName": "Sierra Leone",
+    "nationality": "Sierra Leonean"
+  },
+  {
+    "countryName": "Singapore",
+    "nationality": "Singaporean"
+  },
+  {
+    "countryName": "Sint Maarten (Dutch part)",
+    "nationality": "Dutch"
+  },
+  {
+    "countryName": "Slovakia",
+    "nationality": "Slovak"
+  },
+  {
+    "countryName": "Slovenia",
+    "nationality": "Slovene"
+  },
+  {
+    "countryName": "Solomon Islands",
+    "nationality": "Solomon Islander"
+  },
+  {
+    "countryName": "Somalia",
+    "nationality": "Somali"
+  },
+  {
+    "countryName": "South Africa",
+    "nationality": "South African"
+  },
+  {
+    "countryName": "South Georgia and the South Sandwich Islands",
+    "nationality": "South Georgia and the South Sandwich Islander"
+  },
+  {
+    "countryName": "South Sudan",
+    "nationality": "South Sudanese"
+  },
+  {
+    "countryName": "Spain",
+    "nationality": "Spanish"
+  },
+  {
+    "countryName": "Sri Lanka",
+    "nationality": "Sri Lankan"
+  },
+  {
+    "countryName": "Sudan",
+    "nationality": "Sudanese"
+  },
+  {
+    "countryName": "Suriname",
+    "nationality": "Surinamer"
+  },
+  {
+    "countryName": "Svalbard and Jan Mayen",
+    "nationality": "Norwegian"
+  },
+  {
+    "countryName": "Swaziland",
+    "nationality": "Swazi"
+  },
+  {
+    "countryName": "Sweden",
+    "nationality": "Swedish"
+  },
+  {
+    "countryName": "Switzerland",
+    "nationality": "Swiss"
+  },
+  {
+    "countryName": "Syrian Arab Republic",
+    "nationality": "Syrian"
+  },
+  {
+    "countryName": "Taiwan",
+    "nationality": "Taiwanese"
+  },
+  {
+    "countryName": "Tajikistan",
+    "nationality": "Tadzhik"
+  },
+  {
+    "countryName": "Tanzania, United Republic of",
+    "nationality": "Tanzanian"
+  },
+  {
+    "countryName": "Thailand",
+    "nationality": "Thai"
+  },
+  {
+    "countryName": "Timor-Leste",
+    "nationality": "East Timorese"
+  },
+  {
+    "countryName": "Togo",
+    "nationality": "Togolese"
+  },
+  {
+    "countryName": "Tokelau",
+    "nationality": "Tokelauan"
+  },
+  {
+    "countryName": "Tonga",
+    "nationality": "Tongan"
+  },
+  {
+    "countryName": "Trinidad and Tobago",
+    "nationality": "Trinidadian"
+  },
+  {
+    "countryName": "Tunisia",
+    "nationality": "Tunisian"
+  },
+  {
+    "countryName": "Turkey",
+    "nationality": "Turkish"
+  },
+  {
+    "countryName": "Turkmenistan",
+    "nationality": "Turkmen"
+  },
+  {
+    "countryName": "Turks and Caicos Islands",
+    "nationality": "Turks and Caicos Islander"
+  },
+  {
+    "countryName": "Tuvalu",
+    "nationality": "Tuvaluan"
+  },
+  {
+    "countryName": "Uganda",
+    "nationality": "Ugandan"
+  },
+  {
+    "countryName": "Ukraine",
+    "nationality": "Ukrainian"
+  },
+  {
+    "countryName": "United Arab Emirates",
+    "nationality": "Emirati"
+  },
+  {
+    "countryName": "United Kingdom of Great Britain and Northern Ireland",
+    "nationality": "British"
+  },
+  {
+    "countryName": "United States Minor Outlying Islands",
+    "nationality": "American"
+  },
+  {
+    "countryName": "United States of America",
+    "nationality": "American"
+  },
+  {
+    "countryName": "Uruguay",
+    "nationality": "Uruguayan"
+  },
+  {
+    "countryName": "Uzbekistan",
+    "nationality": "Uzbekistani"
+  },
+  {
+    "countryName": "Vanuatu",
+    "nationality": "Ni-Vanuatu"
+  },
+  {
+    "countryName": "Vatican City",
+    "nationality": "Vatican"
+  },
+  {
+    "countryName": "Venezuela (Bolivarian Republic of)",
+    "nationality": "Venezuelan"
+  },
+  {
+    "countryName": "Vietnam",
+    "nationality": "Vietnamese"
+  },
+  {
+    "countryName": "Virgin Islands (British)",
+    "nationality": "Virgin Islander"
+  },
+  {
+    "countryName": "Virgin Islands (U.S.)",
+    "nationality": "Virgin Islander"
+  },
+  {
+    "countryName": "Wallis and Futuna",
+    "nationality": "Wallis and Futuna Islander"
+  },
+  {
+    "countryName": "Western Sahara",
+    "nationality": "Sahrawi"
+  },
+  {
+    "countryName": "Yemen",
+    "nationality": "Yemeni"
+  },
+  {
+    "countryName": "Zambia",
+    "nationality": "Zambian"
+  },
+  {
+    "countryName": "Zimbabwe",
+    "nationality": "Zimbabwean"
+  }
+]
